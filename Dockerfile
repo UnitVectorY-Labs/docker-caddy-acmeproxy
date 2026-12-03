@@ -1,7 +1,7 @@
 FROM caddy:2-builder AS builder
 
 RUN xcaddy build \
-    --with github.com/caddy-dns/acmeproxy@v1.1.1
+    --with github.com/caddy-dns/acmeproxy
 
 FROM caddy:2
 
